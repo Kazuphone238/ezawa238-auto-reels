@@ -103,7 +103,10 @@
       "status": "published",
       "date": "2026-12-03",
       "container_id": "18123718802031052",
-      "media_id": "18132011032876727"
+      "media_id": "18132011032876727",
+      "story": {
+        "status": "claimed"
+      }
     }
   },
   "last_post_date": "2026-12-03"
