@@ -100,8 +100,9 @@
       }
     },
     "dj-yokai-20261108": {
-      "status": "claimed",
-      "date": "2026-12-03"
+      "status": "processing",
+      "date": "2026-12-03",
+      "container_id": "18123718802031052"
     }
   },
   "last_post_date": "2026-11-07"
