@@ -105,7 +105,8 @@
       "container_id": "18123718802031052",
       "media_id": "18132011032876727",
       "story": {
-        "status": "claimed"
+        "status": "processing",
+        "container_id": "18123718838031052"
       }
     }
   },
